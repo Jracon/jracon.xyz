@@ -1,0 +1,7 @@
+* text=auto
+
+themes/risotto/** linguist-vendored
+
+*.png binary
+*.ico binary
+*.webmanifest binary
